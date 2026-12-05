@@ -1,6 +1,18 @@
 [
   {
     "id": "aHR0cHM6Ly9z",
+    "title": "Video Friday: The Robot You’ll Want to Hug",
+    "titleCn": "Video Friday: The 机器人 You’ll Want to Hug",
+    "summary": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few month...",
+    "summaryCn": "Video Friday is your weekly selection of awesome 机器人s videos, collected by your friends at IEEE Spectrum 机器人s. We also post a weekly calendar of upcoming 机器人s events for the next few month",
+    "source": "IEEE Spectrum",
+    "date": "2026-12-04",
+    "link": "https://spectrum.ieee.org/video-friday-general-purpose-robot",
+    "type": "product",
+    "domain": "humanoid"
+  },
+  {
+    "id": "aHR0cHM6Ly9z",
     "title": "How DARPA Challenged Teams to Bring Robots Into Disaster Triage",
     "titleCn": "How DARPA Challenged Teams to Bring 机器人 Into Disaster Triage",
     "summary": "On 5 November, 10 teams descended upon a 21-hectare mock town in College Station, Texas, called Disaster City. They were there for a nine-day competition to see how well teams of robots and humans cou...",
@@ -346,17 +358,5 @@
     "link": "https://spectrum.ieee.org/tactile-data-robots",
     "type": "research",
     "domain": "embodied"
-  },
-  {
-    "id": "aHR0cHM6Ly9z",
-    "title": "This Robot Will Draw Your Blood Now",
-    "titleCn": "This 机器人 Will Draw Your Blood Now",
-    "summary": "You sit down and put your arm in the cradle. You press a button. The machine takes it from there.A near-infrared light sweeps your inner elbow, hunting for a vein. A puff of alcohol hits your skin. An...",
-    "summaryCn": "You sit down and put your 机械臂 in the cradle. You press a button. The machine takes it from there.A near-infrared light sweeps your inner elbow, hunting for a vein. A puff of alcohol hits your skin. An",
-    "source": "IEEE Spectrum",
-    "date": "2026-09-07",
-    "link": "https://spectrum.ieee.org/blood-draw-robot-vitestro-aletta",
-    "type": "product",
-    "domain": "service"
   }
 ]
