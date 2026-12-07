@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-05",
+  "title": "ROBOT HOT 日报 — 2026-12-05",
+  "totalItems": 1,
+  "sections": [
+    {
+      "key": "research",
+      "label": "学术研究",
+      "emoji": "📄",
+      "count": 1,
+      "items": [
+        {
+          "title": "The Ups and Downs of Robot Sounds",
+          "titleCn": "The Ups and Downs of 机器人 Sounds",
+          "summary": "Some of the most beloved robots of science fiction don’t use speech to communicate. Instead, robots like R2-D2, WALL-E, and Iron Giant rely on functional sounds (beeps, whirs), transformative sounds (...",
+          "summaryCn": "Some of the most beloved 机器人 of science fiction don’t use speech to communicate. Instead, 机器人 like R2-D2, WALL-E, and Iron Giant rely on functional sounds (beeps, whirs), transformative sounds (",
+          "source": "IEEE Spectrum",
+          "link": "https://spectrum.ieee.org/robot-sounds",
+          "type": "research"
+        }
+      ]
+    }
+  ]
+}

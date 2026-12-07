@@ -1,6 +1,18 @@
 [
   {
     "id": "aHR0cHM6Ly9z",
+    "title": "The Ups and Downs of Robot Sounds",
+    "titleCn": "The Ups and Downs of 机器人 Sounds",
+    "summary": "Some of the most beloved robots of science fiction don’t use speech to communicate. Instead, robots like R2-D2, WALL-E, and Iron Giant rely on functional sounds (beeps, whirs), transformative sounds (...",
+    "summaryCn": "Some of the most beloved 机器人 of science fiction don’t use speech to communicate. Instead, 机器人 like R2-D2, WALL-E, and Iron Giant rely on functional sounds (beeps, whirs), transformative sounds (",
+    "source": "IEEE Spectrum",
+    "date": "2026-12-05",
+    "link": "https://spectrum.ieee.org/robot-sounds",
+    "type": "research",
+    "domain": "research"
+  },
+  {
+    "id": "aHR0cHM6Ly9z",
     "title": "Video Friday: The Robot You’ll Want to Hug",
     "titleCn": "Video Friday: The 机器人 You’ll Want to Hug",
     "summary": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few month...",
@@ -346,17 +358,5 @@
     "link": "https://spectrum.ieee.org/video-friday-disaster-response-robots",
     "type": "research",
     "domain": "research"
-  },
-  {
-    "id": "aHR0cHM6Ly9z",
-    "title": "Robots Are Learning to Feel",
-    "titleCn": "机器人 Are 学习 to Feel",
-    "summary": "Dexterous manipulation remains one of the biggest barriers keeping robots from successfully tackling a wide range of everyday tasks. A sense of touch could be the key, but a lack of quality data has h...",
-    "summaryCn": "Dexterous 操作 remains one of the biggest barriers keeping 机器人 from successfully tackling a wide range of everyday tasks. A sense of touch could be the key, but a lack of quality data has h",
-    "source": "IEEE Spectrum",
-    "date": "2026-09-10",
-    "link": "https://spectrum.ieee.org/tactile-data-robots",
-    "type": "research",
-    "domain": "embodied"
   }
 ]
