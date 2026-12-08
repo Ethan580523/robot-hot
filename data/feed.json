@@ -1,6 +1,18 @@
 [
   {
     "id": "aHR0cHM6Ly9z",
+    "title": "Russia Wants to Protect Its Data Centers from Drone Attacks",
+    "titleCn": "Russia Wants to Protect Its Data Centers from 无人机 Attacks",
+    "summary": "In October, a wave of Ukrainian drone strikes hit five Russian data centers in five regions, disrupting operations and forcing two of internet giant Yandex’s facilities offline. Now Russia is reported...",
+    "summaryCn": "In October, a wave of Ukrainian 无人机 strikes hit five Russian data centers in five regions, disrupting operations and forcing two of internet giant Yandex’s facilities offline. Now Russia is reported",
+    "source": "IEEE Spectrum",
+    "date": "2026-12-08",
+    "link": "https://spectrum.ieee.org/russian-data-centers-drone-attacks",
+    "type": "research",
+    "domain": "research"
+  },
+  {
+    "id": "aHR0cHM6Ly9z",
     "title": "The Ups and Downs of Robot Sounds",
     "titleCn": "The Ups and Downs of 机器人 Sounds",
     "summary": "Some of the most beloved robots of science fiction don’t use speech to communicate. Instead, robots like R2-D2, WALL-E, and Iron Giant rely on functional sounds (beeps, whirs), transformative sounds (...",
@@ -346,17 +358,5 @@
     "link": "https://spectrum.ieee.org/humanoid-robot-safety",
     "type": "product",
     "domain": "humanoid"
-  },
-  {
-    "id": "aHR0cHM6Ly9z",
-    "title": "Video Friday: Humanoid Robot Takes On Monkey Bars",
-    "titleCn": "Video Friday: 人形机器人 Takes On Monkey Bars",
-    "summary": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few month...",
-    "summaryCn": "Video Friday is your weekly selection of awesome 机器人s videos, collected by your friends at IEEE Spectrum 机器人s. We also post a weekly calendar of upcoming 机器人s events for the next few month",
-    "source": "IEEE Spectrum",
-    "date": "2026-09-11",
-    "link": "https://spectrum.ieee.org/video-friday-disaster-response-robots",
-    "type": "research",
-    "domain": "research"
   }
 ]

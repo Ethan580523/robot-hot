@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-08",
+  "title": "ROBOT HOT 日报 — 2026-12-08",
+  "totalItems": 1,
+  "sections": [
+    {
+      "key": "research",
+      "label": "学术研究",
+      "emoji": "📄",
+      "count": 1,
+      "items": [
+        {
+          "title": "Russia Wants to Protect Its Data Centers from Drone Attacks",
+          "titleCn": "Russia Wants to Protect Its Data Centers from 无人机 Attacks",
+          "summary": "In October, a wave of Ukrainian drone strikes hit five Russian data centers in five regions, disrupting operations and forcing two of internet giant Yandex’s facilities offline. Now Russia is reported...",
+          "summaryCn": "In October, a wave of Ukrainian 无人机 strikes hit five Russian data centers in five regions, disrupting operations and forcing two of internet giant Yandex’s facilities offline. Now Russia is reported",
+          "source": "IEEE Spectrum",
+          "link": "https://spectrum.ieee.org/russian-data-centers-drone-attacks",
+          "type": "research"
+        }
+      ]
+    }
+  ]
+}
