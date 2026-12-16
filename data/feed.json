@@ -1,6 +1,18 @@
 [
   {
     "id": "aHR0cHM6Ly9z",
+    "title": "Ping-Pong Robot Is a Breakthrough for Humanoids",
+    "titleCn": "Ping-Pong 机器人 Is a Breakthrough for 人形机器人s",
+    "summary": "The first humanoid robot that plays table tennis relying solely on onboard cameras in a breakthrough demonstration that could pave the way for massive cost reductions in humanoid robot deployments. Th...",
+    "summaryCn": "The first 人形机器人 that plays table tennis relying solely on onboard cameras in a breakthrough demonstration that could pave the way for massive cost reductions in 人形机器人 部署s. Th",
+    "source": "IEEE Spectrum",
+    "date": "2026-12-16",
+    "link": "https://spectrum.ieee.org/ping-pong-humanoid-robot",
+    "type": "research",
+    "domain": "humanoid"
+  },
+  {
+    "id": "aHR0cHM6Ly9z",
     "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
     "titleCn": "How TARSBOT Is Moving 具身智能 AI From Demonstrations to 工厂 Floors",
     "summary": "This article is brought to you by TARSBOT.For the past few years, embodied AI has often been discussed through high-profile demonstrations: humanoid robots performing on the stage, dexterous hands man...",
@@ -346,17 +358,5 @@
     "link": "https://spectrum.ieee.org/sustainability-robotics-barbara-mazzolai",
     "type": "product",
     "domain": "research"
-  },
-  {
-    "id": "aHR0cHM6Ly9z",
-    "title": "Video Friday: Two Birotors Make a Quadrotor",
-    "titleCn": "Video Friday: Two Birotors Make a Quadrotor",
-    "summary": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few month...",
-    "summaryCn": "Video Friday is your weekly selection of awesome 机器人s videos, collected by your friends at IEEE Spectrum 机器人s. We also post a weekly calendar of upcoming 机器人s events for the next few month",
-    "source": "IEEE Spectrum",
-    "date": "2026-09-18",
-    "link": "https://spectrum.ieee.org/video-friday-quadrotor-from-birotor",
-    "type": "research",
-    "domain": "components"
   }
 ]
