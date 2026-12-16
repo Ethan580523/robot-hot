@@ -1,6 +1,18 @@
 [
   {
     "id": "aHR0cHM6Ly9z",
+    "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
+    "titleCn": "How TARSBOT Is Moving 具身智能 AI From Demonstrations to 工厂 Floors",
+    "summary": "This article is brought to you by TARSBOT.For the past few years, embodied AI has often been discussed through high-profile demonstrations: humanoid robots performing on the stage, dexterous hands man...",
+    "summaryCn": "This article is brought to you by TARSBOT.For the past few years, 具身智能 AI has often been discussed through high-profile demonstrations: 人形机器人s performing on the stage, dexterous hands man",
+    "source": "IEEE Spectrum",
+    "date": "2026-12-15",
+    "link": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
+    "type": "industry",
+    "domain": "industrial"
+  },
+  {
+    "id": "aHR0cHM6Ly9z",
     "title": "Video Friday: Kangaroo Hit the Beach for Some Fun in the Sun",
     "titleCn": "Video Friday: Kangaroo Hit the Beach for Some Fun in the Sun",
     "summary": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few month...",
@@ -346,17 +358,5 @@
     "link": "https://spectrum.ieee.org/video-friday-quadrotor-from-birotor",
     "type": "research",
     "domain": "components"
-  },
-  {
-    "id": "aHR0cHM6Ly9z",
-    "title": "Rethinking Robot Safety in the Age of AI",
-    "titleCn": "Rethinking 机器人 安全 in the Age of AI",
-    "summary": "This article is brought to you by VicOne.Robot safety has traditionally asked: Can a machine remain safe when something goes wrong? Physical AI raises a harder question: Can a machine remain safe when...",
-    "summaryCn": "This article is brought to you by VicOne.机器人 安全 has traditionally asked: Can a machine remain safe when something goes wrong? 物理AI 筹集 a harder question: Can a machine remain safe when",
-    "source": "IEEE Spectrum",
-    "date": "2026-09-16",
-    "link": "https://spectrum.ieee.org/physical-ai-robot-cybersecurity-vicone",
-    "type": "research",
-    "domain": "embodied"
   }
 ]
