@@ -1,6 +1,18 @@
 [
   {
     "id": "aHR0cHM6Ly9z",
+    "title": "The Top 5 Robotics Stories of 2026",
+    "titleCn": "The Top 5 机器人s Stories of 2026",
+    "summary": "For better or worse (pretty sure it’s better, actually), 2026 was a somewhat less absolutely bonkers year for robotics compared to recent years. Don’t get me wrong—there’s still an uncomfortable amoun...",
+    "summaryCn": "For better or worse (pretty sure it’s better, actually), 2026 was a somewhat less absolutely bonkers year for 机器人s compared to recent years. Don’t get me wrong—there’s still an uncomfortable amoun",
+    "source": "IEEE Spectrum",
+    "date": "2026-12-23",
+    "link": "https://spectrum.ieee.org/top-robots-stories-2026",
+    "type": "product",
+    "domain": "humanoid"
+  },
+  {
+    "id": "aHR0cHM6Ly9z",
     "title": "Video Friday: All-Terrain Quadruped Rocks Arms",
     "titleCn": "Video Friday: All-Terrain 四足机器人 Rocks 机械臂s",
     "summary": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few month...",
@@ -15,8 +27,8 @@
     "id": "aHR0cHM6Ly9z",
     "title": "Ping-Pong Robot Is a Breakthrough for Humanoids",
     "titleCn": "Ping-Pong 机器人 Is a Breakthrough for 人形机器人s",
-    "summary": "The first humanoid robot that plays table tennis relying solely on onboard cameras in a breakthrough demonstration that could pave the way for massive cost reductions in humanoid robot deployments. Th...",
-    "summaryCn": "The first 人形机器人 that plays table tennis relying solely on onboard cameras in a breakthrough demonstration that could pave the way for massive cost reductions in 人形机器人 部署s. Th",
+    "summary": "In a breakthrough demonstration, the first humanoid robot that plays table tennis relying solely on onboard cameras could pave the way for massive cost reductions in humanoid robot deployments. The ne...",
+    "summaryCn": "In a breakthrough demonstration, the first 人形机器人 that plays table tennis relying solely on onboard cameras could pave the way for massive cost reductions in 人形机器人 部署s. The ne",
     "source": "IEEE Spectrum",
     "date": "2026-12-16",
     "link": "https://spectrum.ieee.org/ping-pong-humanoid-robot",
@@ -346,17 +358,5 @@
     "link": "https://spectrum.ieee.org/video-friday-goose-household-robots",
     "type": "product",
     "domain": "humanoid"
-  },
-  {
-    "id": "aHR0cHM6Ly9z",
-    "title": "Mexican EPICS in IEEE Team Builds Portable Educational Platform",
-    "titleCn": "Mexican EPICS in IEEE Team Builds Portable Educational Platform",
-    "summary": "In Guadalajara, Mexico, many high schools have motivated teachers and talented students with an interest in science, technology, engineering, and mathematics, but they lack access to advanced tools su...",
-    "summaryCn": "In Guadalajara, Mexico, many high schools have motivated teachers and talented students with an interest in science, technology, engineering, and mathematics, but they lack access to advanced tools su",
-    "source": "IEEE Spectrum",
-    "date": "2026-09-24",
-    "link": "https://spectrum.ieee.org/epics-in-ieee-portable-educational",
-    "type": "research",
-    "domain": "research"
   }
 ]
