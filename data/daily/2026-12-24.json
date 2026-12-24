@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-24",
+  "title": "ROBOT HOT 日报 — 2026-12-24",
+  "totalItems": 1,
+  "sections": [
+    {
+      "key": "humanoid",
+      "label": "人形机器人",
+      "emoji": "🤖",
+      "count": 1,
+      "items": [
+        {
+          "title": "Humanoid Robots Take a Step Back From Legs",
+          "titleCn": "人形机器人s Take a Step Back From Legs",
+          "summary": "The promise of fully humanoid robots is that by replicating the human form, they will rapidly be able to integrate into all sorts of jobs that humans do now. So far, this promise remains unrealized. D...",
+          "summaryCn": "The promise of fully 人形机器人s is that by replicating the human form, they will rapidly be able to integrate into all sorts of jobs that humans do now. So far, this promise remains unrealized. D",
+          "source": "IEEE Spectrum",
+          "link": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+          "type": "industry"
+        }
+      ]
+    }
+  ]
+}
