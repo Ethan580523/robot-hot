@@ -1,6 +1,18 @@
 [
   {
     "id": "aHR0cHM6Ly9z",
+    "title": "Video Friday: Happy Robot Holidays 2026!",
+    "titleCn": "Video Friday: Happy 机器人 Holidays 2026!",
+    "summary": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few month...",
+    "summaryCn": "Video Friday is your weekly selection of awesome 机器人s videos, collected by your friends at IEEE Spectrum 机器人s. We also post a weekly calendar of upcoming 机器人s events for the next few month",
+    "source": "IEEE Spectrum",
+    "date": "2026-12-25",
+    "link": "https://spectrum.ieee.org/video-friday-christmas-robot-2026",
+    "type": "product",
+    "domain": "research"
+  },
+  {
+    "id": "aHR0cHM6Ly9z",
     "title": "Humanoid Robots Take a Step Back From Legs",
     "titleCn": "人形机器人s Take a Step Back From Legs",
     "summary": "The promise of fully humanoid robots is that by replicating the human form, they will rapidly be able to integrate into all sorts of jobs that humans do now. So far, this promise remains unrealized. D...",
@@ -346,17 +358,5 @@
     "link": "https://spectrum.ieee.org/robust-robot-hand",
     "type": "product",
     "domain": "humanoid"
-  },
-  {
-    "id": "aHR0cHM6Ly9y",
-    "title": "A Day in the Life of a Roboticist: Charlie Kemp",
-    "titleCn": "A Day in the Life of a 机器人ist: Charlie Kemp",
-    "summary": "Building useful robots starts with understanding the people who use them. For Charlie Kemp, cofounder and chief technology officer of Hello Robot, that means developing assistive robots that can help ...",
-    "summaryCn": "Building useful 机器人 starts with understanding the people who use them. For Charlie Kemp, cofounder and chief technology officer of Hello 机器人, that means developing assistive 机器人 that can help ",
-    "source": "IEEE Spectrum",
-    "date": "2026-09-28",
-    "link": "https://robotsguide.com/learn/a-day-in-the-life-of-a-roboticist-charlie-kemp",
-    "type": "research",
-    "domain": "research"
   }
 ]
