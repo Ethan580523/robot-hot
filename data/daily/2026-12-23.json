@@ -4,9 +4,9 @@
   "totalItems": 1,
   "sections": [
     {
-      "key": "humanoid",
-      "label": "人形机器人",
-      "emoji": "🤖",
+      "key": "research",
+      "label": "学术研究",
+      "emoji": "📄",
       "count": 1,
       "items": [
         {

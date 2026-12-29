@@ -63,13 +63,13 @@
     }
   ],
   "domainStats": {
-    "research": 8,
-    "humanoid": 15,
+    "research": 9,
+    "humanoid": 14,
     "industrial": 1,
     "components": 2,
     "service": 1,
     "drone": 2,
     "embodied": 1
   },
-  "lastUpdate": "2026-12-28T15:27:47.818Z"
+  "lastUpdate": "2026-12-29T01:26:43.395Z"
 }
